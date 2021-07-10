@@ -40,3 +40,13 @@ COMMON ISSUES
 
 
 -Run UTAU as administrator and try again
+
+
+"Pico, Whitty and other voicebanks sounds terrible!!"
+
+
+-Either an UTAU problem or your UST doesnt fits for them
+
+
+-Here's a list for the range of notes each voicebank need (Check piano roll and just go to Edit > Move Region by Number, then put 24, 12, -12 or -24 depending on the voicebank and UST):
+![](https://cdn.discordapp.com/attachments/797264701598990346/863530988575260722/unknown.png)
