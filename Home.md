@@ -14,3 +14,29 @@ you can load a midi in File > Import or either create a midi inside UTAU itself
 
 
 When you're done, go to Project > Render wav
+
+
+COMMON ISSUES
+------------------
+"It doesnt sounds!!"
+
+
+-The UST/song needs to be on Romaji CV (lyrics like "a" "e" "i" "o" or "u" needs to be on the notes)
+
+
+-Select all the UST with right click > Select All, then press play
+
+
+-You maybe didn't select the voicebank and you're using the default UTAU one
+
+
+-try changing to resampler.dll on the Project Settings
+
+
+"I get an error when rendering!!"
+
+
+-try changing to resampler.dll (or disable it if its already enabled) on the Project Settings
+
+
+-Run UTAU as administrator and try again
