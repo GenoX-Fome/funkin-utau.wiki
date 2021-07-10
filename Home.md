@@ -13,4 +13,4 @@ Then you can do anything with it (crediting, ofc lol)
 you can load a midi in File > Import or either create a midi inside UTAU itself
 
 
-Project > Render wav
+When you're done, go to Project > Render wav
